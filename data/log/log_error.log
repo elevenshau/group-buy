@@ -1,0 +1,5 @@
+25-07-31.15:31:12.402 [http-nio-8091-exec-10] ERROR MarketIndexController  - 查询拼团营销配置限流:xfg01
+25-07-31.15:31:19.499 [http-nio-8091-exec-8] ERROR MarketIndexController  - 查询拼团营销配置限流:xfg01
+25-07-31.15:32:39.022 [http-nio-8091-exec-10] ERROR MarketIndexController  - 查询拼团营销配置限流:xfg01
+25-07-31.15:32:40.113 [http-nio-8091-exec-2] ERROR MarketIndexController  - 查询拼团营销配置限流:xfg01
+25-07-31.15:32:41.145 [http-nio-8091-exec-3] ERROR MarketIndexController  - 查询拼团营销配置限流:xfg01

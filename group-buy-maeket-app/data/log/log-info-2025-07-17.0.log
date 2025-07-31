@@ -1,0 +1,55 @@
+25-07-17.17:40:39.588 [main            ] INFO  ApiTest                - Starting ApiTest using Java 1.8.0_451 on eleven with PID 39288 (started by 31200 in D:\javaproject\group-buy-maeket\group-buy-maeket-app)
+25-07-17.17:40:39.589 [main            ] INFO  ApiTest                - The following 1 profile is active: "dev"
+25-07-17.17:40:42.139 [main            ] INFO  ApiTest                - Started ApiTest in 3.156 seconds (JVM running for 4.394)
+25-07-17.17:40:42.458 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-07-17.17:40:43.507 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-07-17.17:40:43.875 [main            ] INFO  ApiTest                - 测试结果:[{"activityId":100123,"createTime":1733566780000,"discountId":"25120207","endTime":1733566780000,"groupType":0,"id":1,"startTime":1733566780000,"status":0,"tagId":"1","tagScope":"1","takeLimitCount":1,"target":1,"updateTime":1733566780000,"validTime":15}]
+25-07-17.17:40:43.890 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-07-17.17:40:43.922 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-07-17.17:40:54.511 [main            ] INFO  ApiTest                - Starting ApiTest using Java 1.8.0_451 on eleven with PID 30616 (started by 31200 in D:\javaproject\group-buy-maeket\group-buy-maeket-app)
+25-07-17.17:40:54.512 [main            ] INFO  ApiTest                - The following 1 profile is active: "dev"
+25-07-17.17:40:56.925 [main            ] INFO  ApiTest                - Started ApiTest in 2.946 seconds (JVM running for 4.003)
+25-07-17.17:40:57.171 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-07-17.17:40:58.005 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-07-17.17:40:58.281 [main            ] INFO  ApiTest                - 测试结果:[{"createTime":1733566815000,"discountDesc":"测试优惠","discountId":"9890001","discountName":"测试优惠","discountType":0,"id":1,"marketExpr":"20","marketPlan":"ZJ","updateTime":1733566815000}]
+25-07-17.17:40:58.293 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-07-17.17:40:58.319 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-07-17.20:25:19.696 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Starting IIndexGroupBuyMarketServiceTest using Java 1.8.0_451 on eleven with PID 15160 (started by 31200 in D:\javaproject\group-buy-maeket\group-buy-maeket-app)
+25-07-17.20:25:19.697 [main            ] INFO  IIndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-07-17.20:25:22.503 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Started IIndexGroupBuyMarketServiceTest in 3.495 seconds (JVM running for 4.755)
+25-07-17.20:25:22.856 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-07-17.20:25:23.724 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-07-17.20:25:23.863 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-07-17.20:25:23.888 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-07-17.20:27:43.208 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Starting IIndexGroupBuyMarketServiceTest using Java 1.8.0_451 on eleven with PID 8220 (started by 31200 in D:\javaproject\group-buy-maeket\group-buy-maeket-app)
+25-07-17.20:27:43.209 [main            ] INFO  IIndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-07-17.20:27:45.635 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Started IIndexGroupBuyMarketServiceTest in 2.985 seconds (JVM running for 4.0)
+25-07-17.20:27:45.886 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-07-17.20:27:46.705 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-07-17.20:27:46.801 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-07-17.20:27:46.808 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-07-17.20:30:19.724 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Starting IIndexGroupBuyMarketServiceTest using Java 1.8.0_451 on eleven with PID 7908 (started by 31200 in D:\javaproject\group-buy-maeket\group-buy-maeket-app)
+25-07-17.20:30:19.725 [main            ] INFO  IIndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-07-17.20:30:22.199 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Started IIndexGroupBuyMarketServiceTest in 2.993 seconds (JVM running for 3.996)
+25-07-17.20:30:22.434 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-07-17.20:30:23.268 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-07-17.20:30:23.359 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-07-17.20:30:23.368 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-07-17.20:32:15.075 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Starting IIndexGroupBuyMarketServiceTest using Java 1.8.0_451 on eleven with PID 7520 (started by 31200 in D:\javaproject\group-buy-maeket\group-buy-maeket-app)
+25-07-17.20:32:15.077 [main            ] INFO  IIndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-07-17.20:32:17.462 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Started IIndexGroupBuyMarketServiceTest in 2.894 seconds (JVM running for 3.915)
+25-07-17.20:32:17.692 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-07-17.20:32:18.498 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-07-17.20:32:18.814 [main            ] INFO  IIndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"xiaofuge"}
+25-07-17.20:32:18.814 [main            ] INFO  IIndexGroupBuyMarketServiceTest - 返回结果:null
+25-07-17.20:32:18.825 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-07-17.20:32:18.858 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-07-17.20:33:05.770 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Starting IIndexGroupBuyMarketServiceTest using Java 1.8.0_451 on eleven with PID 42172 (started by 31200 in D:\javaproject\group-buy-maeket\group-buy-maeket-app)
+25-07-17.20:33:05.772 [main            ] INFO  IIndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-07-17.20:33:08.132 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Started IIndexGroupBuyMarketServiceTest in 2.935 seconds (JVM running for 4.084)
+25-07-17.20:33:08.395 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-07-17.20:33:09.303 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-07-17.20:33:09.596 [main            ] INFO  IIndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"xiaofuge"}
+25-07-17.20:33:09.608 [main            ] INFO  IIndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":0.00,"endTime":1733566780000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":false,"isVisible":false,"originalPrice":100.00,"startTime":1733566780000,"targetCount":1}
+25-07-17.20:33:09.619 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-07-17.20:33:09.639 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.

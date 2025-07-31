@@ -1,0 +1,5 @@
+spring:
+  config:
+    name: group-buy-maeket-app
+  profiles:
+    active: dev

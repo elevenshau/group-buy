@@ -1,0 +1,177 @@
+25-07-31.15:27:23.163 [main            ] INFO  Application            - Starting Application using Java 1.8.0_451 on eleven with PID 29968 (D:\javaproject\group-buy-maeket\group-buy-maeket-app\target\classes started by 31200 in D:\javaproject\group-buy-maeket)
+25-07-31.15:27:23.166 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-07-31.15:27:24.435 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-07-31.15:27:24.438 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-07-31.15:27:24.545 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 89 ms. Found 0 Redis repository interfaces.
+25-07-31.15:27:25.068 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'cn.bugstack.wrench.dynamic.config.center.config.DynamicConfigCenterRegisterAutoConfig' of type [cn.bugstack.wrench.dynamic.config.center.config.DynamicConfigCenterRegisterAutoConfig$$EnhancerBySpringCGLIB$$9947c24] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-07-31.15:27:25.089 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'xfg.wrench.config-cn.bugstack.wrench.dynamic.config.center.config.DynamicConfigCenterAutoProperties' of type [cn.bugstack.wrench.dynamic.config.center.config.DynamicConfigCenterAutoProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-07-31.15:27:25.102 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [cn.bugstack.config.RedisClientConfig$$EnhancerBySpringCGLIB$$1a4e038f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-07-31.15:27:25.107 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-cn.bugstack.config.RedisClientConfigProperties' of type [cn.bugstack.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-07-31.15:27:25.372 [main            ] INFO  Version                - Redisson 3.26.0
+25-07-31.15:27:26.028 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-07-31.15:27:26.043 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-07-31.15:27:26.117 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-07-31.15:27:26.141 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'dynamicConfigCenterService' of type [cn.bugstack.wrench.dynamic.config.center.domain.service.DynamicConfigCenterService] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-07-31.15:27:26.424 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port(s): 8091 (http)
+25-07-31.15:27:26.435 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8091"]
+25-07-31.15:27:26.436 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-07-31.15:27:26.436 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/9.0.75]
+25-07-31.15:27:26.611 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-07-31.15:27:26.612 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3399 ms
+25-07-31.15:27:28.387 [main            ] INFO  Version                - Redisson 3.26.0
+25-07-31.15:27:28.401 [redisson-netty-5-5] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-07-31.15:27:28.442 [redisson-netty-5-23] INFO  ConnectionsHolder      - 10 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-07-31.15:27:28.442 [main            ] INFO  DynamicConfigCenterRegisterAutoConfig - xfg-wrench，注册器（redis）链接初始化完成。127.0.0.1 64 true
+25-07-31.15:27:29.463 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-07-31.15:27:29.610 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8091"]
+25-07-31.15:27:29.631 [main            ] INFO  TomcatWebServer        - Tomcat started on port(s): 8091 (http) with context path ''
+25-07-31.15:27:29.631 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [192.168.52.128:5672]
+25-07-31.15:27:29.666 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#417446d9:0/SimpleConnection@24ee6faa [delegate=amqp://root@192.168.52.128:5672/, localPort= 58066]
+25-07-31.15:27:29.792 [main            ] INFO  Application            - Started Application in 7.134 seconds (JVM running for 8.422)
+25-07-31.15:27:30.469 [RMI TCP Connection(2)-192.168.52.1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-07-31.15:27:30.469 [RMI TCP Connection(2)-192.168.52.1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-07-31.15:27:30.474 [RMI TCP Connection(2)-192.168.52.1] INFO  DispatcherServlet      - Completed initialization in 5 ms
+25-07-31.15:27:32.314 [RMI TCP Connection(4)-192.168.52.1] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-07-31.15:27:32.695 [RMI TCP Connection(4)-192.168.52.1] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-07-31.15:27:52.200 [http-nio-8091-exec-2] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:27:52.216 [http-nio-8091-exec-2] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:27:52.365 [http-nio-8091-exec-2] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:27:52.365 [http-nio-8091-exec-2] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:27:52.681 [http-nio-8091-exec-2] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:28:08.263 [http-nio-8091-exec-3] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:28:08.265 [http-nio-8091-exec-3] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:28:08.277 [http-nio-8091-exec-3] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:28:08.277 [http-nio-8091-exec-3] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:28:08.304 [http-nio-8091-exec-3] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:28:10.020 [http-nio-8091-exec-1] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:28:10.021 [http-nio-8091-exec-1] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:28:10.032 [http-nio-8091-exec-1] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:28:10.035 [http-nio-8091-exec-1] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:28:10.061 [http-nio-8091-exec-1] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:28:11.236 [http-nio-8091-exec-4] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:28:11.236 [http-nio-8091-exec-4] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:28:11.250 [http-nio-8091-exec-4] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:28:11.250 [http-nio-8091-exec-4] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:28:11.278 [http-nio-8091-exec-4] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:28:12.413 [http-nio-8091-exec-6] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:28:12.413 [http-nio-8091-exec-6] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:28:12.418 [http-nio-8091-exec-6] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:28:12.418 [http-nio-8091-exec-6] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:28:12.430 [http-nio-8091-exec-6] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:28:13.686 [http-nio-8091-exec-5] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:28:13.686 [http-nio-8091-exec-5] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:28:13.701 [http-nio-8091-exec-5] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:28:13.701 [http-nio-8091-exec-5] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:28:13.726 [http-nio-8091-exec-5] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:28:14.803 [http-nio-8091-exec-7] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:28:14.803 [http-nio-8091-exec-7] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:28:14.814 [http-nio-8091-exec-7] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:28:14.814 [http-nio-8091-exec-7] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:28:14.845 [http-nio-8091-exec-7] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:28:16.015 [http-nio-8091-exec-8] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:28:16.015 [http-nio-8091-exec-8] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:28:16.026 [http-nio-8091-exec-8] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:28:16.026 [http-nio-8091-exec-8] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:28:16.054 [http-nio-8091-exec-8] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:28:17.152 [http-nio-8091-exec-9] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:28:17.152 [http-nio-8091-exec-9] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:28:17.161 [http-nio-8091-exec-9] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:28:17.161 [http-nio-8091-exec-9] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:28:17.180 [http-nio-8091-exec-9] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:28:18.309 [http-nio-8091-exec-10] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:28:18.311 [http-nio-8091-exec-10] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:28:18.325 [http-nio-8091-exec-10] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:28:18.325 [http-nio-8091-exec-10] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:28:18.349 [http-nio-8091-exec-10] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:28:19.437 [http-nio-8091-exec-2] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:28:19.437 [http-nio-8091-exec-2] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:28:19.451 [http-nio-8091-exec-2] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:28:19.451 [http-nio-8091-exec-2] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:28:19.484 [http-nio-8091-exec-2] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:30:20.096 [http-nio-8091-exec-1] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:30:20.115 [http-nio-8091-exec-1] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:30:20.120 [http-nio-8091-exec-1] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:30:20.120 [http-nio-8091-exec-1] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:30:20.132 [http-nio-8091-exec-1] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:30:21.189 [http-nio-8091-exec-4] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:30:21.189 [http-nio-8091-exec-4] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:30:21.193 [http-nio-8091-exec-4] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:30:21.193 [http-nio-8091-exec-4] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:30:21.205 [http-nio-8091-exec-4] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:30:22.171 [http-nio-8091-exec-6] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:30:22.171 [http-nio-8091-exec-6] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:30:22.175 [http-nio-8091-exec-6] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:30:22.175 [http-nio-8091-exec-6] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:30:22.186 [http-nio-8091-exec-6] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:30:23.197 [http-nio-8091-exec-5] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:30:23.197 [http-nio-8091-exec-5] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:30:23.208 [http-nio-8091-exec-5] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:30:23.208 [http-nio-8091-exec-5] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:30:23.223 [http-nio-8091-exec-5] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:31:10.503 [http-nio-8091-exec-7] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:10.503 [http-nio-8091-exec-7] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:31:10.514 [http-nio-8091-exec-7] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:31:10.515 [http-nio-8091-exec-7] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:31:10.535 [http-nio-8091-exec-7] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:31:11.155 [http-nio-8091-exec-8] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:11.155 [http-nio-8091-exec-8] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:31:11.165 [http-nio-8091-exec-8] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:31:11.165 [http-nio-8091-exec-8] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:31:11.181 [http-nio-8091-exec-8] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:31:11.765 [http-nio-8091-exec-9] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:11.765 [http-nio-8091-exec-9] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:31:11.773 [http-nio-8091-exec-9] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:31:11.773 [http-nio-8091-exec-9] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:31:11.789 [http-nio-8091-exec-9] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:31:12.400 [http-nio-8091-exec-10] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:12.400 [http-nio-8091-exec-10] INFO  RateLimiterAOP         - 限流-超频次拦截：xfg01
+25-07-31.15:31:12.402 [http-nio-8091-exec-10] ERROR MarketIndexController  - 查询拼团营销配置限流:xfg01
+25-07-31.15:31:12.903 [http-nio-8091-exec-2] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:12.904 [http-nio-8091-exec-2] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:31:12.909 [http-nio-8091-exec-2] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:31:12.909 [http-nio-8091-exec-2] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:31:12.925 [http-nio-8091-exec-2] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:31:13.940 [http-nio-8091-exec-3] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:13.940 [http-nio-8091-exec-3] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:31:13.947 [http-nio-8091-exec-3] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:31:13.948 [http-nio-8091-exec-3] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:31:13.974 [http-nio-8091-exec-3] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:31:14.888 [http-nio-8091-exec-1] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:14.888 [http-nio-8091-exec-1] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:31:14.896 [http-nio-8091-exec-1] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:31:14.896 [http-nio-8091-exec-1] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:31:14.907 [http-nio-8091-exec-1] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:31:15.831 [http-nio-8091-exec-4] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:15.832 [http-nio-8091-exec-4] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:31:15.839 [http-nio-8091-exec-4] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:31:15.839 [http-nio-8091-exec-4] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:31:15.865 [http-nio-8091-exec-4] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:31:16.616 [http-nio-8091-exec-6] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:16.617 [http-nio-8091-exec-6] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:31:16.626 [http-nio-8091-exec-6] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:31:16.626 [http-nio-8091-exec-6] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:31:16.645 [http-nio-8091-exec-6] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:31:17.561 [http-nio-8091-exec-5] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:17.561 [http-nio-8091-exec-5] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:31:17.568 [http-nio-8091-exec-5] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:31:17.568 [http-nio-8091-exec-5] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:31:17.589 [http-nio-8091-exec-5] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:31:18.504 [http-nio-8091-exec-7] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:18.504 [http-nio-8091-exec-7] INFO  MarketIndexController  - 查询拼团营销配置开始:xfg01 goodsId:9890001
+25-07-31.15:31:18.509 [http-nio-8091-exec-7] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:xfg01 requestParameter:MarketProductEntity(userId=xfg01, goodsId=9890001, source=s01, channel=c01, activityId=null)
+25-07-31.15:31:18.509 [http-nio-8091-exec-7] INFO  MJCalculateService     - 优惠策略折扣计算:0
+25-07-31.15:31:18.534 [http-nio-8091-exec-7] INFO  MarketIndexController  - 查询拼团营销配置完成:xfg01 goodsId:9890001 response:{"code":"0000","data":{"goods":{"deductionPrice":10.00,"goodsId":"9890001","originalPrice":100.00,"payPrice":90.00},"teamList":[],"teamStatistic":{"allTeamCompleteCount":0,"allTeamCount":1,"allTeamUserCount":3}},"info":"成功"}
+25-07-31.15:31:19.498 [http-nio-8091-exec-8] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:31:19.499 [http-nio-8091-exec-8] INFO  RateLimiterAOP         - 限流-超频次拦截：xfg01
+25-07-31.15:31:19.499 [http-nio-8091-exec-8] ERROR MarketIndexController  - 查询拼团营销配置限流:xfg01
+25-07-31.15:32:39.022 [http-nio-8091-exec-10] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:32:39.022 [http-nio-8091-exec-10] INFO  RateLimiterAOP         - 限流-黑名单拦截(24h)：xfg01
+25-07-31.15:32:39.022 [http-nio-8091-exec-10] ERROR MarketIndexController  - 查询拼团营销配置限流:xfg01
+25-07-31.15:32:40.113 [http-nio-8091-exec-2] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:32:40.113 [http-nio-8091-exec-2] INFO  RateLimiterAOP         - 限流-黑名单拦截(24h)：xfg01
+25-07-31.15:32:40.113 [http-nio-8091-exec-2] ERROR MarketIndexController  - 查询拼团营销配置限流:xfg01
+25-07-31.15:32:41.145 [http-nio-8091-exec-3] INFO  RateLimiterAOP         - aop attr xfg01
+25-07-31.15:32:41.145 [http-nio-8091-exec-3] INFO  RateLimiterAOP         - 限流-黑名单拦截(24h)：xfg01
+25-07-31.15:32:41.145 [http-nio-8091-exec-3] ERROR MarketIndexController  - 查询拼团营销配置限流:xfg01
+25-07-31.15:54:02.722 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-07-31.15:54:03.126 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
