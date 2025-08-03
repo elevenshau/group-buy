@@ -84,8 +84,6 @@ public class MarketNode extends AbstractGroupBuyMarketSupport<MarketProductEntit
         dynamicContext.setDeductionPrice(skuVO.getOriginalPrice().subtract(payPrice));
         dynamicContext.setPayPrice(payPrice);
 
-
-
         return router(requestParameter, dynamicContext);
     }
 
